@@ -1,0 +1,5 @@
+@1|4|1/12/2024|01/12/2024|Approved|casual|p|l|2/12/2024|3/12/2024|Leave approved by Director|5|1$
+@1|5|1/12/2024|01/12/2024|Approved|earned|pg|l|4/12/2024|5/12/2024|Leave approved by Director|6|1$
+@5|1|29/11/2024|29/11/2024|Approved|unpaid|fazaia|illness|20/4/2025|26/4/2025|Leave approved by Director|7|1$
+@5|2|29/11/2024|29/11/2024|Approved|earned|fazaia|illness|3/4/2025|8/4/2025|Leave approved by Director|8|1$
+@5|3|1/12/2024|01/12/2024|Approved|earned|lohl|lol|12/12/2024|24/12/2024|Leave approved by Director|9|1$

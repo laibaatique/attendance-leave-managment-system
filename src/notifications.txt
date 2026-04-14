@@ -1,0 +1,2 @@
+#1@2|Your casual leave for date "2/12/2024 to 3/12/2024" is approved by director|@3|Your earned leave for date "4/12/2024 to 5/12/2024" is approved by director|$
+#5@1|Your unpaid leave for date "20/4/2025 to 26/4/2025" is approved by Supervisor. Still waiting for director's approval|@2|Your unpaid leave for date "20/4/2025 to 26/4/2025" is approved by director|@3|Your earned leave for date "3/4/2025 to 8/4/2025" is approved by Supervisor. Still waiting for director's approval|@4|Your earned leave for date "3/4/2025 to 8/4/2025" is approved by director|$
